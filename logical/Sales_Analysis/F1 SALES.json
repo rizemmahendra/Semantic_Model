@@ -139,6 +139,16 @@
           "expressionObjects" : [ "logicalColumn:Sales_Analysis.D5 PROMOTIONS.Promo Category", "logicalColumn:Sales_Analysis.F1 SALES.Amount Sold" ]
         }
       }
+    }, {
+      "name" : "User Login",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "LOGICAL_COLUMNS",
+        "logicalExpression" : {
+          "expressionTemplate" : "VALUEOF(NQ_SESSION.USER)"
+        }
+      }
     } ],
     "logicalTableSources" : [ {
       "name" : "F1 SALES",

@@ -1,0 +1,26 @@
+{
+  "presentationTable" : {
+    "name" : "Branch",
+    "presentationColumns" : [ {
+      "name" : "Branch Code",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Branch.Branch Code",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Name",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Branch.Branch Name",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Key",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Branch.Branch Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "City",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Branch.City",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Region",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Branch.Region",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

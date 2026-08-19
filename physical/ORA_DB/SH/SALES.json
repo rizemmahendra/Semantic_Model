@@ -1,0 +1,82 @@
+{
+  "physicalTable" : {
+    "name" : "SALES",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "AMOUNT_SOLD",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : false
+    }, {
+      "name" : "CHANNEL_ID",
+      "dataType" : "INT",
+      "length" : 1,
+      "nullable" : false
+    }, {
+      "name" : "CUST_ID",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : false
+    }, {
+      "name" : "PROD_ID",
+      "dataType" : "INT",
+      "length" : 6,
+      "nullable" : false
+    }, {
+      "name" : "PROMO_ID",
+      "dataType" : "INT",
+      "length" : 6,
+      "nullable" : false
+    }, {
+      "name" : "QUANTITY_SOLD",
+      "dataType" : "INT",
+      "length" : 3,
+      "nullable" : false
+    }, {
+      "name" : "TIME_ID",
+      "dataType" : "DATETIME",
+      "length" : 3,
+      "nullable" : false
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    },
+    "joins" : [ {
+      "rightTable" : "physicalTable:ORA_DB.SH.CHANNELS",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:ORA_DB.SH.SALES.CHANNEL_ID",
+        "rightColumn" : "physicalColumn:ORA_DB.SH.CHANNELS.CHANNEL_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:ORA_DB.SH.CUSTOMERS",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:ORA_DB.SH.SALES.CUST_ID",
+        "rightColumn" : "physicalColumn:ORA_DB.SH.CUSTOMERS.CUST_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:ORA_DB.SH.PRODUCTS",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:ORA_DB.SH.SALES.PROD_ID",
+        "rightColumn" : "physicalColumn:ORA_DB.SH.PRODUCTS.PROD_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:ORA_DB.SH.PROMOTIONS",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:ORA_DB.SH.SALES.PROMO_ID",
+        "rightColumn" : "physicalColumn:ORA_DB.SH.PROMOTIONS.PROMO_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:ORA_DB.SH.TIMES",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:ORA_DB.SH.SALES.TIME_ID",
+        "rightColumn" : "physicalColumn:ORA_DB.SH.TIMES.TIME_ID"
+      } ]
+    } ]
+  }
+}

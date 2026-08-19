@@ -1,0 +1,21 @@
+{
+  "physicalTable" : {
+    "name" : "CAL_MONTH_SALES_MV",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "DOLLARS",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "CALENDAR_MONTH_DESC",
+      "dataType" : "VARCHAR",
+      "length" : 8,
+      "nullable" : false
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    }
+  }
+}

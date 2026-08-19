@@ -1,0 +1,17 @@
+{
+  "subjectArea" : {
+    "name" : "03 Loan",
+    "sourceBusinessModel" : "businessModel:Loan Payment",
+    "tableOrder" : [ {
+      "name" : "presentationTable:03 Loan.Account"
+    }, {
+      "name" : "presentationTable:03 Loan.Branch"
+    }, {
+      "name" : "presentationTable:03 Loan.Customer"
+    }, {
+      "name" : "presentationTable:03 Loan.Date"
+    }, {
+      "name" : "presentationTable:03 Loan.Loan Payments"
+    } ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "physicalTable": {
+    "name": "D4 TIMES",
+    "sourceTable": "physicalTable:ORA_DB.SH.TIMES",
+    "caching": {
+      "enable": true
+    },
+    "additionalKeys": [
+      [
+        "TIME_ID"
+      ]
+    ]
+  }
+}

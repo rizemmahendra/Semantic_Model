@@ -1,0 +1,21 @@
+{
+  "subjectArea" : {
+    "name" : "01 Transaction",
+    "sourceBusinessModel" : "businessModel:Bank Transaction",
+    "tableOrder" : [ {
+      "name" : "presentationTable:01 Transaction.Account"
+    }, {
+      "name" : "presentationTable:01 Transaction.Branch"
+    }, {
+      "name" : "presentationTable:01 Transaction.Channel"
+    }, {
+      "name" : "presentationTable:01 Transaction.Customer"
+    }, {
+      "name" : "presentationTable:01 Transaction.Date"
+    }, {
+      "name" : "presentationTable:01 Transaction.Transaction Type"
+    }, {
+      "name" : "presentationTable:01 Transaction.Transactions"
+    } ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "logicalTable" : {
+    "name" : "Channel",
+    "type" : "DIMENSION",
+    "logicalColumns" : [ {
+      "name" : "Channel Group",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "DIM_CHANNEL",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:BANK_IM.BANK_IM.DIM_CHANNEL.CHANNEL_GROUP" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Channel Name",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "DIM_CHANNEL",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:BANK_IM.BANK_IM.DIM_CHANNEL.CHANNEL_NAME" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Channel Key",
+      "dataType" : "DOUBLE",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "DIM_CHANNEL",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:BANK_IM.BANK_IM.DIM_CHANNEL.CHANNEL_SK" ]
+          }
+        } ]
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "DIM_CHANNEL",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:BANK_IM.BANK_IM.DIM_CHANNEL" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "primaryKey" : [ "Channel Key" ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "physicalTable" : {
+    "name" : "FACT_DAILY_ACCOUNT_BALANCE",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "ACCOUNT_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "BALANCE_FACT_ID",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : false
+    }, {
+      "name" : "BRANCH_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "CLOSING_BALANCE",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "CUSTOMER_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "DATE_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "INTEREST_EARNED",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "OPENING_BALANCE",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    } ],
+    "additionalKeys" : [ [ "BALANCE_FACT_ID" ] ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    },
+    "joins" : [ {
+      "rightTable" : "physicalTable:BANK_IM.BANK_IM.DIM_ACCOUNT",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:BANK_IM.BANK_IM.FACT_DAILY_ACCOUNT_BALANCE.ACCOUNT_SK",
+        "rightColumn" : "physicalColumn:BANK_IM.BANK_IM.DIM_ACCOUNT.ACCOUNT_SK"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:BANK_IM.BANK_IM.DIM_BRANCH",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:BANK_IM.BANK_IM.FACT_DAILY_ACCOUNT_BALANCE.BRANCH_SK",
+        "rightColumn" : "physicalColumn:BANK_IM.BANK_IM.DIM_BRANCH.BRANCH_SK"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:BANK_IM.BANK_IM.DIM_CUSTOMER",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:BANK_IM.BANK_IM.FACT_DAILY_ACCOUNT_BALANCE.CUSTOMER_SK",
+        "rightColumn" : "physicalColumn:BANK_IM.BANK_IM.DIM_CUSTOMER.CUSTOMER_SK"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:BANK_IM.BANK_IM.DIM_DATE",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:BANK_IM.BANK_IM.FACT_DAILY_ACCOUNT_BALANCE.DATE_SK",
+        "rightColumn" : "physicalColumn:BANK_IM.BANK_IM.DIM_DATE.DATE_SK"
+      } ]
+    } ]
+  }
+}

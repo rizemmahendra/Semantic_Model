@@ -1,0 +1,32 @@
+{
+  "physicalTable" : {
+    "name" : "DIM_TRANSACTION_TYPE",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "CATEGORY",
+      "dataType" : "VARCHAR",
+      "length" : 30,
+      "nullable" : true
+    }, {
+      "name" : "TXN_CODE",
+      "dataType" : "VARCHAR",
+      "length" : 10,
+      "nullable" : true
+    }, {
+      "name" : "TXN_NAME",
+      "dataType" : "VARCHAR",
+      "length" : 50,
+      "nullable" : true
+    }, {
+      "name" : "TXN_TYPE_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : false
+    } ],
+    "additionalKeys" : [ [ "TXN_TYPE_SK" ] ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    }
+  }
+}

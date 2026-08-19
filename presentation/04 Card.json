@@ -1,0 +1,17 @@
+{
+  "subjectArea" : {
+    "name" : "04 Card",
+    "sourceBusinessModel" : "businessModel:Card Transaction",
+    "tableOrder" : [ {
+      "name" : "presentationTable:04 Card.Account"
+    }, {
+      "name" : "presentationTable:04 Card.Card Transactions"
+    }, {
+      "name" : "presentationTable:04 Card.Channel"
+    }, {
+      "name" : "presentationTable:04 Card.Customer"
+    }, {
+      "name" : "presentationTable:04 Card.Date"
+    } ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "presentationTable" : {
+    "name" : "Customers",
+    "alternateNames" : [ "D1 CUSTOMERS" ],
+    "presentationColumns" : [ {
+      "name" : "City",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D1 CUSTOMERS.Cust City",
+      "alternateNames" : [ "Cust City" ]
+    }, {
+      "name" : "Cust Email",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D1 CUSTOMERS.Cust Email",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "First Name",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D1 CUSTOMERS.Cust First Name",
+      "alternateNames" : [ "Cust First Name" ]
+    }, {
+      "name" : "Gender",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D1 CUSTOMERS.Cust Gender",
+      "alternateNames" : [ "Cust Gender" ]
+    }, {
+      "name" : "Last Name",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D1 CUSTOMERS.Cust Last Name",
+      "alternateNames" : [ "Cust Last Name" ]
+    }, {
+      "name" : "Marital Status",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D1 CUSTOMERS.Cust Marital Status",
+      "alternateNames" : [ "Cust Marital Status" ]
+    }, {
+      "name" : "Province",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D1 CUSTOMERS.Cust State Province",
+      "alternateNames" : [ "Cust State Province" ]
+    }, {
+      "name" : "Year Of Birth",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D1 CUSTOMERS.Cust Year Of Birth",
+      "alternateNames" : [ "Cust Year Of Birth" ]
+    }, {
+      "name" : "Customer Label",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D1 CUSTOMERS.Customer Label",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Full Name",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D1 CUSTOMERS.Full Name",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

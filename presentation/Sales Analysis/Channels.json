@@ -1,0 +1,15 @@
+{
+  "presentationTable" : {
+    "name" : "Channels",
+    "alternateNames" : [ "D6 CHANNELS" ],
+    "presentationColumns" : [ {
+      "name" : "Channel Class",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D6 CHANNELS.Channel Class",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Channel",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D6 CHANNELS.Channel Desc",
+      "alternateNames" : [ "Channel Desc" ]
+    } ]
+  }
+}

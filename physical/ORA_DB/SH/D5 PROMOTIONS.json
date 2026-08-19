@@ -1,0 +1,14 @@
+{
+  "physicalTable": {
+    "name": "D5 PROMOTIONS",
+    "sourceTable": "physicalTable:ORA_DB.SH.PROMOTIONS",
+    "caching": {
+      "enable": true
+    },
+    "additionalKeys": [
+      [
+        "PROMO_ID"
+      ]
+    ]
+  }
+}

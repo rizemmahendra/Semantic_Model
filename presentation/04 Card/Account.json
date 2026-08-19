@@ -1,0 +1,26 @@
+{
+  "presentationTable" : {
+    "name" : "Account",
+    "presentationColumns" : [ {
+      "name" : "Account Number",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Account.Account Number",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Account Key",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Account.Account Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Account Type",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Account.Account Type",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Open Date",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Account.Open Date",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Status",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Account.Status",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "presentationTable" : {
+    "name" : "Branch",
+    "presentationColumns" : [ {
+      "name" : "Branch Code",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Branch.Branch Code",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Name",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Branch.Branch Name",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Key",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Branch.Branch Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "City",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Branch.City",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Region",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Branch.Region",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

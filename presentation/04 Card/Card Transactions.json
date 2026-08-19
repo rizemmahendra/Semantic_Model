@@ -1,0 +1,38 @@
+{
+  "presentationTable" : {
+    "name" : "Card Transactions",
+    "presentationColumns" : [ {
+      "name" : "Account Key",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Card Transactions.Account Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Card Transaction Fact Key",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Card Transactions.Card Transaction Fact Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Cashback Amount",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Card Transactions.Cashback Amount",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Channel Key",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Card Transactions.Channel Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Key",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Card Transactions.Customer Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Date Key",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Card Transactions.Date Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Transaction Amount",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Card Transactions.Transaction Amount",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Transaction Type Key",
+      "sourceLogicalColumn" : "logicalColumn:Card Transaction.Card Transactions.Transaction Type Key",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

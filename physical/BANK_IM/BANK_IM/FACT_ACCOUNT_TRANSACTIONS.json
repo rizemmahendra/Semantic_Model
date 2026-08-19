@@ -1,0 +1,100 @@
+{
+  "physicalTable" : {
+    "name" : "FACT_ACCOUNT_TRANSACTIONS",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "ACCOUNT_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "BRANCH_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "CHANNEL_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "CUSTOMER_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "DATE_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "FEE_AMOUNT",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "TXN_AMOUNT",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "TXN_FACT_ID",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : false
+    }, {
+      "name" : "TXN_TYPE_SK",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    } ],
+    "additionalKeys" : [ [ "TXN_FACT_ID" ] ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    },
+    "joins" : [ {
+      "rightTable" : "physicalTable:BANK_IM.BANK_IM.DIM_ACCOUNT",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:BANK_IM.BANK_IM.FACT_ACCOUNT_TRANSACTIONS.ACCOUNT_SK",
+        "rightColumn" : "physicalColumn:BANK_IM.BANK_IM.DIM_ACCOUNT.ACCOUNT_SK"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:BANK_IM.BANK_IM.DIM_BRANCH",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:BANK_IM.BANK_IM.FACT_ACCOUNT_TRANSACTIONS.BRANCH_SK",
+        "rightColumn" : "physicalColumn:BANK_IM.BANK_IM.DIM_BRANCH.BRANCH_SK"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:BANK_IM.BANK_IM.DIM_CHANNEL",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:BANK_IM.BANK_IM.FACT_ACCOUNT_TRANSACTIONS.CHANNEL_SK",
+        "rightColumn" : "physicalColumn:BANK_IM.BANK_IM.DIM_CHANNEL.CHANNEL_SK"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:BANK_IM.BANK_IM.DIM_CUSTOMER",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:BANK_IM.BANK_IM.FACT_ACCOUNT_TRANSACTIONS.CUSTOMER_SK",
+        "rightColumn" : "physicalColumn:BANK_IM.BANK_IM.DIM_CUSTOMER.CUSTOMER_SK"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:BANK_IM.BANK_IM.DIM_DATE",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:BANK_IM.BANK_IM.FACT_ACCOUNT_TRANSACTIONS.DATE_SK",
+        "rightColumn" : "physicalColumn:BANK_IM.BANK_IM.DIM_DATE.DATE_SK"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:BANK_IM.BANK_IM.DIM_TRANSACTION_TYPE",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:BANK_IM.BANK_IM.FACT_ACCOUNT_TRANSACTIONS.TXN_TYPE_SK",
+        "rightColumn" : "physicalColumn:BANK_IM.BANK_IM.DIM_TRANSACTION_TYPE.TXN_TYPE_SK"
+      } ]
+    } ]
+  }
+}

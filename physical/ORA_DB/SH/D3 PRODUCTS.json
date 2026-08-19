@@ -1,0 +1,14 @@
+{
+  "physicalTable": {
+    "name": "D3 PRODUCTS",
+    "sourceTable": "physicalTable:ORA_DB.SH.PRODUCTS",
+    "caching": {
+      "enable": true
+    },
+    "additionalKeys": [
+      [
+        "PROD_ID"
+      ]
+    ]
+  }
+}

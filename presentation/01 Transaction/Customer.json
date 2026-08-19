@@ -1,0 +1,26 @@
+{
+  "presentationTable" : {
+    "name" : "Customer",
+    "presentationColumns" : [ {
+      "name" : "Customer Number",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Customer.Customer Number",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Customer.Customer Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Type",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Customer.Customer Type",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Name",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Customer.Customer Name",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Segment",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Customer.Segment",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

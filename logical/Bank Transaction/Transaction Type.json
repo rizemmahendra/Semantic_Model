@@ -1,0 +1,74 @@
+{
+  "logicalTable" : {
+    "name" : "Transaction Type",
+    "type" : "DIMENSION",
+    "logicalColumns" : [ {
+      "name" : "Category",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "DIM_FACT_ACCOUNT_TRANSACTIONS_TYPE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:BANK_IM.BANK_IM.DIM_TRANSACTION_TYPE.CATEGORY" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Transaction Code",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "DIM_FACT_ACCOUNT_TRANSACTIONS_TYPE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:BANK_IM.BANK_IM.DIM_TRANSACTION_TYPE.TXN_CODE" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Transaction Name",
+      "dataType" : "VARCHAR",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "DIM_FACT_ACCOUNT_TRANSACTIONS_TYPE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:BANK_IM.BANK_IM.DIM_TRANSACTION_TYPE.TXN_NAME" ]
+          }
+        } ]
+      }
+    }, {
+      "name" : "Transaction Type Key",
+      "dataType" : "DOUBLE",
+      "writeable" : false,
+      "logicalColumnSource" : {
+        "derivedFrom" : "PHYSICAL_COLUMNS",
+        "physicalMappings" : [ {
+          "logicalTableSource" : "DIM_FACT_ACCOUNT_TRANSACTIONS_TYPE",
+          "physicalExpression" : {
+            "expressionTemplate" : "%1",
+            "expressionObjects" : [ "physicalColumn:BANK_IM.BANK_IM.DIM_TRANSACTION_TYPE.TXN_TYPE_SK" ]
+          }
+        } ]
+      }
+    } ],
+    "logicalTableSources" : [ {
+      "name" : "DIM_FACT_ACCOUNT_TRANSACTIONS_TYPE",
+      "disable" : false,
+      "tableMapping" : {
+        "tables" : [ "physicalTable:BANK_IM.BANK_IM.DIM_TRANSACTION_TYPE" ]
+      },
+      "combineWithOtherFragments" : false,
+      "enableFragmentSelection" : false,
+      "distinctValues" : false
+    } ],
+    "primaryKey" : [ "Transaction Type Key" ]
+  }
+}

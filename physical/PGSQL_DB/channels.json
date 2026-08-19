@@ -1,0 +1,41 @@
+{
+  "physicalTable" : {
+    "name" : "channels",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "channel_class_id",
+      "dataType" : "DOUBLE",
+      "length" : 1000,
+      "nullable" : false
+    }, {
+      "name" : "channel_total",
+      "dataType" : "VARCHAR",
+      "length" : 13,
+      "nullable" : true
+    }, {
+      "name" : "channel_total_id",
+      "dataType" : "DOUBLE",
+      "length" : 1000,
+      "nullable" : false
+    }, {
+      "name" : "channel_desc",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    }, {
+      "name" : "channel_id",
+      "dataType" : "DOUBLE",
+      "length" : 1000,
+      "nullable" : false
+    }, {
+      "name" : "channel_class",
+      "dataType" : "VARCHAR",
+      "length" : 20,
+      "nullable" : true
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    }
+  }
+}

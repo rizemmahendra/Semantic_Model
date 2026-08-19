@@ -1,0 +1,17 @@
+{
+  "subjectArea" : {
+    "name" : "02 Daily Balance",
+    "sourceBusinessModel" : "businessModel:Account Balance",
+    "tableOrder" : [ {
+      "name" : "presentationTable:02 Daily Balance.Account"
+    }, {
+      "name" : "presentationTable:02 Daily Balance.Branch"
+    }, {
+      "name" : "presentationTable:02 Daily Balance.Customer"
+    }, {
+      "name" : "presentationTable:02 Daily Balance.Daily Account Balance"
+    }, {
+      "name" : "presentationTable:02 Daily Balance.Date"
+    } ]
+  }
+}

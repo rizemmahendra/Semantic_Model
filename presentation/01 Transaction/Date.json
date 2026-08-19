@@ -1,0 +1,30 @@
+{
+  "presentationTable" : {
+    "name" : "Date",
+    "presentationColumns" : [ {
+      "name" : "Date Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Date.Date Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Day Of Week",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Date.Day Of Week",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Date",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Date.Date",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Month",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Date.Month",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Quarter",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Date.Quarter",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Year",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Date.Year",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

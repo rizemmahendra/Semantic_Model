@@ -1,0 +1,23 @@
+{
+  "subjectArea" : {
+    "name" : "Sales Analysis",
+    "sourceBusinessModel" : "businessModel:Sales_Analysis",
+    "tableOrder" : [ {
+      "name" : "presentationTable:Sales Analysis.Time"
+    }, {
+      "name" : "presentationTable:Sales Analysis.Products"
+    }, {
+      "name" : "presentationTable:Sales Analysis.Customers"
+    }, {
+      "name" : "presentationTable:Sales Analysis.Promotions"
+    }, {
+      "name" : "presentationTable:Sales Analysis.Channels"
+    }, {
+      "name" : "presentationTable:Sales Analysis.Sales"
+    } ],
+    "localization" : {
+      "localizationKey" : "Sales Analysis",
+      "nameVariable" : "VALUEOF(NQ_SESSION.CN_Sales_Analysis)"
+    }
+  }
+}

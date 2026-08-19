@@ -1,0 +1,26 @@
+{
+  "presentationTable" : {
+    "name" : "Account",
+    "presentationColumns" : [ {
+      "name" : "Account Number",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Account.Account Number",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Account Key",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Account.Account Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Account Type",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Account.Account Type",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Open Date",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Account.Open Date",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Status",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Account.Status",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

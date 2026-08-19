@@ -1,0 +1,26 @@
+{
+  "presentationTable" : {
+    "name" : "Branch",
+    "presentationColumns" : [ {
+      "name" : "Branch Code",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Branch.Branch Code",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Name",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Branch.Branch Name",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Key",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Branch.Branch Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "City",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Branch.City",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Region",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Branch.Region",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

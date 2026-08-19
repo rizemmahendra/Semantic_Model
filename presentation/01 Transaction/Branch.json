@@ -1,0 +1,26 @@
+{
+  "presentationTable" : {
+    "name" : "Branch",
+    "presentationColumns" : [ {
+      "name" : "Branch Code",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Branch.Branch Code",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Name",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Branch.Branch Name",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Branch.Branch Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "City",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Branch.City",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Region",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Branch.Region",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

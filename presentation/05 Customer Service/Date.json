@@ -1,0 +1,30 @@
+{
+  "presentationTable" : {
+    "name" : "Date",
+    "presentationColumns" : [ {
+      "name" : "Date Key",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Date.Date Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Day Of Week",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Date.Day Of Week",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Date",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Date.Date",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Month",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Date.Month",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Quarter",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Date.Quarter",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Year",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Date.Year",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

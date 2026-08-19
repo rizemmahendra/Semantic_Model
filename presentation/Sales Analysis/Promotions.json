@@ -1,0 +1,35 @@
+{
+  "presentationTable" : {
+    "name" : "Promotions",
+    "alternateNames" : [ "D5 PROMOTIONS" ],
+    "presentationColumns" : [ {
+      "name" : "Promo Begin Date",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D5 PROMOTIONS.Promo Begin Date",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Promo Category",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D5 PROMOTIONS.Promo Category",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Promo Cost",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D5 PROMOTIONS.Promo Cost",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Promo End Date",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D5 PROMOTIONS.Promo End Date",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Promo Name",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D5 PROMOTIONS.Promo Name",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Promo Subcategory",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D5 PROMOTIONS.Promo Subcategory",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Promo Status",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D5 PROMOTIONS.Promo Status",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

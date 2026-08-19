@@ -1,0 +1,35 @@
+{
+  "presentationTable" : {
+    "name" : "Products",
+    "alternateNames" : [ "D3 PRODUCTS" ],
+    "presentationColumns" : [ {
+      "name" : "Product Category",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D3 PRODUCTS.Prod Category",
+      "alternateNames" : [ "Prod Category" ]
+    }, {
+      "name" : "Desciption",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D3 PRODUCTS.Prod Desc",
+      "alternateNames" : [ "Prod Desc" ]
+    }, {
+      "name" : "Minimum Price",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D3 PRODUCTS.Prod Min Price",
+      "alternateNames" : [ "Prod Min Price" ]
+    }, {
+      "name" : "Product",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D3 PRODUCTS.Prod Name",
+      "alternateNames" : [ "Prod Name" ]
+    }, {
+      "name" : "Status",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D3 PRODUCTS.Prod Status",
+      "alternateNames" : [ "Prod Status" ]
+    }, {
+      "name" : "Product Subcategory",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D3 PRODUCTS.Prod Subcategory",
+      "alternateNames" : [ "Prod Subcategory" ]
+    }, {
+      "name" : "Total",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D3 PRODUCTS.Prod Total",
+      "alternateNames" : [ "Prod Total" ]
+    } ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "businessModel" : {
+    "name" : "Bank Transaction",
+    "disable" : false
+  }
+}

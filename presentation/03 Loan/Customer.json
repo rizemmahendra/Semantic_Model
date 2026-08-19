@@ -1,0 +1,26 @@
+{
+  "presentationTable" : {
+    "name" : "Customer",
+    "presentationColumns" : [ {
+      "name" : "Customer Number",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Customer.Customer Number",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Key",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Customer.Customer Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Type",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Customer.Customer Type",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Name",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Customer.Customer Name",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Segment",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Customer.Segment",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

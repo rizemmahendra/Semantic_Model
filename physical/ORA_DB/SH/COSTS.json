@@ -1,0 +1,70 @@
+{
+  "physicalTable" : {
+    "name" : "COSTS",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "CHANNEL_ID",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : false
+    }, {
+      "name" : "PROD_ID",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : false
+    }, {
+      "name" : "PROMO_ID",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : false
+    }, {
+      "name" : "TIME_ID",
+      "dataType" : "DATETIME",
+      "length" : 22,
+      "nullable" : false
+    }, {
+      "name" : "UNIT_COST",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : false
+    }, {
+      "name" : "UNIT_PRICE",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : false
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    },
+    "joins" : [ {
+      "rightTable" : "physicalTable:ORA_DB.SH.CHANNELS",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:ORA_DB.SH.COSTS.CHANNEL_ID",
+        "rightColumn" : "physicalColumn:ORA_DB.SH.CHANNELS.CHANNEL_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:ORA_DB.SH.PRODUCTS",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:ORA_DB.SH.COSTS.PROD_ID",
+        "rightColumn" : "physicalColumn:ORA_DB.SH.PRODUCTS.PROD_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:ORA_DB.SH.PROMOTIONS",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:ORA_DB.SH.COSTS.PROMO_ID",
+        "rightColumn" : "physicalColumn:ORA_DB.SH.PROMOTIONS.PROMO_ID"
+      } ]
+    }, {
+      "rightTable" : "physicalTable:ORA_DB.SH.TIMES",
+      "useJoinExpression" : false,
+      "joinConditions" : [ {
+        "leftColumn" : "physicalColumn:ORA_DB.SH.COSTS.TIME_ID",
+        "rightColumn" : "physicalColumn:ORA_DB.SH.TIMES.TIME_ID"
+      } ]
+    } ]
+  }
+}

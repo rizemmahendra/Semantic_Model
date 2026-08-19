@@ -1,0 +1,27 @@
+{
+  "presentationTable" : {
+    "name" : "Sales",
+    "alternateNames" : [ "F1 SALES" ],
+    "presentationColumns" : [ {
+      "name" : "Revenue",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.F1 SALES.Amount Sold",
+      "alternateNames" : [ "Amount Sold" ]
+    }, {
+      "name" : "Quantity Sold",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.F1 SALES.Quantity Sold",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Average Selling Price",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.F1 SALES.Average Selling Price",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Internet Revenue",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.F1 SALES.Internet Sales",
+      "alternateNames" : [ "Internet Sales" ]
+    }, {
+      "name" : "Promotion Internet Revenue",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.F1 SALES.Promotion Internet Sales",
+      "alternateNames" : [ "Promotion Internet Sales" ]
+    } ]
+  }
+}

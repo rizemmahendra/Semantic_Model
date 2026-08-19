@@ -1,0 +1,34 @@
+{
+  "presentationTable" : {
+    "name" : "Time",
+    "presentationColumns" : [ {
+      "name" : "Month",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D4 TIMES.Calendar Month Desc",
+      "alternateNames" : [ "Calendar Month Desc" ],
+      "localization" : {
+        "localizationKey" : "Month",
+        "nameVariable" : "VALUEOF(NQ_SESSION.CN_Sales_Analysis_Time_Calendar_Month_Desc)"
+      }
+    }, {
+      "name" : "Quarter",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D4 TIMES.Calendar Quarter Desc",
+      "alternateNames" : [ "Calendar Quarter Desc" ]
+    }, {
+      "name" : "Year",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D4 TIMES.Calendar Year",
+      "alternateNames" : [ "Calendar Year" ]
+    }, {
+      "name" : "Day Name",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D4 TIMES.Day Name",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Day of Month",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D4 TIMES.Day Number In Month",
+      "alternateNames" : [ "Day Number In Month" ]
+    }, {
+      "name" : "Week Ending",
+      "sourceLogicalColumn" : "logicalColumn:Sales_Analysis.D4 TIMES.Week Ending Day",
+      "alternateNames" : [ "Week Ending Day" ]
+    } ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "physicalTable": {
+    "name": "D1 CUSTOMERS",
+    "sourceTable": "physicalTable:ORA_DB.SH.CUSTOMERS",
+    "caching": {
+      "enable": true
+    },
+    "additionalKeys": [
+      [
+        "CUST_ID"
+      ]
+    ]
+  }
+}

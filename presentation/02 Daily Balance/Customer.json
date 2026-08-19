@@ -1,0 +1,26 @@
+{
+  "presentationTable" : {
+    "name" : "Customer",
+    "presentationColumns" : [ {
+      "name" : "Customer Number",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Customer.Customer Number",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Key",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Customer.Customer Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Type",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Customer.Customer Type",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Name",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Customer.Customer Name",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Segment",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Customer.Segment",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

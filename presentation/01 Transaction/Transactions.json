@@ -1,0 +1,42 @@
+{
+  "presentationTable" : {
+    "name" : "Transactions",
+    "presentationColumns" : [ {
+      "name" : "Account Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Transactions.Account Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Transactions.Branch Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Channel Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Transactions.Channel Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Transactions.Customer Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Date Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Transactions.Date Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Fee Amount",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Transactions.Fee Amount",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Transaction Amount",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Transactions.Transaction Amount",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Transaction Fact Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Transactions.Transaction Fact Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Transaction Type Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Transactions.Transaction Type Key",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

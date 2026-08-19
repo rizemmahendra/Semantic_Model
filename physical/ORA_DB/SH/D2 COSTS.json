@@ -1,0 +1,9 @@
+{
+  "physicalTable": {
+    "name": "D2 COSTS",
+    "sourceTable": "physicalTable:ORA_DB.SH.COSTS",
+    "caching": {
+      "enable": true
+    }
+  }
+}

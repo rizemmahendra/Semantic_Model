@@ -1,0 +1,17 @@
+{
+  "subjectArea" : {
+    "name" : "05 Customer Service",
+    "sourceBusinessModel" : "businessModel:Customer Interaction",
+    "tableOrder" : [ {
+      "name" : "presentationTable:05 Customer Service.Branch"
+    }, {
+      "name" : "presentationTable:05 Customer Service.Channel"
+    }, {
+      "name" : "presentationTable:05 Customer Service.Customer"
+    }, {
+      "name" : "presentationTable:05 Customer Service.Customer Interactions"
+    }, {
+      "name" : "presentationTable:05 Customer Service.Date"
+    } ]
+  }
+}

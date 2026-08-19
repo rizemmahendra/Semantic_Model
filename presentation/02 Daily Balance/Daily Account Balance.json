@@ -1,0 +1,38 @@
+{
+  "presentationTable" : {
+    "name" : "Daily Account Balance",
+    "presentationColumns" : [ {
+      "name" : "Account Key",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Daily Account Balance.Account Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Balance Fact Key",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Daily Account Balance.Balance Fact Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Key",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Daily Account Balance.Branch Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Closing Balance",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Daily Account Balance.Closing Balance",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Key",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Daily Account Balance.Customer Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Date Key",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Daily Account Balance.Date Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Interest Earned",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Daily Account Balance.Interest Earned",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Opening Balance",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Daily Account Balance.Opening Balance",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

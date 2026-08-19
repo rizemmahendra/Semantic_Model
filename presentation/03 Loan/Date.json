@@ -1,0 +1,30 @@
+{
+  "presentationTable" : {
+    "name" : "Date",
+    "presentationColumns" : [ {
+      "name" : "Date Key",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Date.Date Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Day Of Week",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Date.Day Of Week",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Date",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Date.Date",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Month",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Date.Month",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Quarter",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Date.Quarter",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Year",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Date.Year",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

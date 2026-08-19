@@ -1,0 +1,36 @@
+{
+  "physicalTable" : {
+    "name" : "FWEEK_PSCAT_SALES_MV",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "CHANNEL_ID",
+      "dataType" : "INT",
+      "length" : 1,
+      "nullable" : false
+    }, {
+      "name" : "DOLLARS",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    }, {
+      "name" : "PROD_SUBCATEGORY",
+      "dataType" : "VARCHAR",
+      "length" : 50,
+      "nullable" : false
+    }, {
+      "name" : "PROMO_ID",
+      "dataType" : "INT",
+      "length" : 6,
+      "nullable" : false
+    }, {
+      "name" : "WEEK_ENDING_DAY",
+      "dataType" : "DATETIME",
+      "length" : 6,
+      "nullable" : false
+    } ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "physicalTable": {
+    "name": "F1 SALES",
+    "sourceTable": "physicalTable:ORA_DB.SH.SALES",
+    "caching": {
+      "enable": true
+    },
+    "joins": [      {
+        "rightTable": "physicalTable:ORA_DB.SH.D1 CUSTOMERS",
+        "joinConditions": [          {
+            "leftColumn": "physicalColumn:ORA_DB.SH.F1 SALES.CUST_ID",
+            "rightColumn": "physicalColumn:ORA_DB.SH.D1 CUSTOMERS.CUST_ID"
+          }
+        ]
+      },
+      {
+        "rightTable": "physicalTable:ORA_DB.SH.D3 PRODUCTS",
+        "joinConditions": [          {
+            "leftColumn": "physicalColumn:ORA_DB.SH.F1 SALES.PROD_ID",
+            "rightColumn": "physicalColumn:ORA_DB.SH.D3 PRODUCTS.PROD_ID"
+          }
+        ]
+      },
+      {
+        "rightTable": "physicalTable:ORA_DB.SH.D4 TIMES",
+        "joinConditions": [          {
+            "leftColumn": "physicalColumn:ORA_DB.SH.F1 SALES.TIME_ID",
+            "rightColumn": "physicalColumn:ORA_DB.SH.D4 TIMES.TIME_ID"
+          }
+        ]
+      },
+      {
+        "rightTable": "physicalTable:ORA_DB.SH.D5 PROMOTIONS",
+        "joinConditions": [          {
+            "leftColumn": "physicalColumn:ORA_DB.SH.F1 SALES.PROMO_ID",
+            "rightColumn": "physicalColumn:ORA_DB.SH.D5 PROMOTIONS.PROMO_ID"
+          }
+        ]
+      },
+      {
+        "rightTable": "physicalTable:PGSQL_DB.D6 CHANNELS",
+        "joinConditions": [          {
+            "leftColumn": "physicalColumn:ORA_DB.SH.F1 SALES.CHANNEL_ID",
+            "rightColumn": "physicalColumn:PGSQL_DB.D6 CHANNELS.channel_id"
+          }
+        ]
+      }
+    ],
+    "additionalKeys": [
+      [
+        "PROD_ID"
+      ],
+      [
+        "CUST_ID"
+      ]
+    ]
+  }
+}

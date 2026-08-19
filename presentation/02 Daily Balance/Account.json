@@ -1,0 +1,26 @@
+{
+  "presentationTable" : {
+    "name" : "Account",
+    "presentationColumns" : [ {
+      "name" : "Account Number",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Account.Account Number",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Account Key",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Account.Account Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Account Type",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Account.Account Type",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Open Date",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Account.Open Date",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Status",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Account.Status",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

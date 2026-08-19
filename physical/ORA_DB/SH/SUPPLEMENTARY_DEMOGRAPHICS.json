@@ -1,0 +1,82 @@
+{
+  "physicalTable" : {
+    "name" : "SUPPLEMENTARY_DEMOGRAPHICS",
+    "sourceType" : "TABLE",
+    "physicalColumns" : [ {
+      "name" : "AFFINITY_CARD",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : true
+    }, {
+      "name" : "BASEBALL",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : true
+    }, {
+      "name" : "COMMENTS",
+      "dataType" : "VARCHAR",
+      "length" : 4000,
+      "nullable" : true
+    }, {
+      "name" : "CRICKET",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : true
+    }, {
+      "name" : "CUST_ID",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : false
+    }, {
+      "name" : "EDUCATION",
+      "dataType" : "VARCHAR",
+      "length" : 21,
+      "nullable" : true
+    }, {
+      "name" : "GOLF",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : true
+    }, {
+      "name" : "HOUSEHOLD_SIZE",
+      "dataType" : "VARCHAR",
+      "length" : 21,
+      "nullable" : true
+    }, {
+      "name" : "MISC",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : true
+    }, {
+      "name" : "OCCUPATION",
+      "dataType" : "VARCHAR",
+      "length" : 21,
+      "nullable" : true
+    }, {
+      "name" : "SOCCER",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : true
+    }, {
+      "name" : "TENNIS",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : true
+    }, {
+      "name" : "UNKNOWN",
+      "dataType" : "DOUBLE",
+      "length" : 10,
+      "nullable" : true
+    }, {
+      "name" : "YRS_RESIDENCE",
+      "dataType" : "DOUBLE",
+      "length" : 22,
+      "nullable" : true
+    } ],
+    "additionalKeys" : [ [ "CUST_ID" ] ],
+    "caching" : {
+      "enable" : true,
+      "expiryTime" : 0
+    }
+  }
+}

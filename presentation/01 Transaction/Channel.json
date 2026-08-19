@@ -1,0 +1,18 @@
+{
+  "presentationTable" : {
+    "name" : "Channel",
+    "presentationColumns" : [ {
+      "name" : "Channel Group",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Channel.Channel Group",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Channel Name",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Channel.Channel Name",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Channel Key",
+      "sourceLogicalColumn" : "logicalColumn:Bank Transaction.Channel.Channel Key",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

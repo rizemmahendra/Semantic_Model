@@ -1,0 +1,14 @@
+{
+  "physicalTable": {
+    "name": "D6 CHANNELS",
+    "sourceTable": "physicalTable:PGSQL_DB.channels",
+    "caching": {
+      "enable": true
+    },
+    "additionalKeys": [
+      [
+        "channel_id"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "presentationTable" : {
+    "name" : "Loan Payments",
+    "presentationColumns" : [ {
+      "name" : "Account Key",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Loan Payments.Account Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Branch Key",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Loan Payments.Branch Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Key",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Loan Payments.Customer Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Date Key",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Loan Payments.Date Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Interest Paid",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Loan Payments.Interest Paid",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Loan Payment Fact Key",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Loan Payments.Loan Payment Fact Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Penalty Paid",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Loan Payments.Penalty Paid",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Principal Paid",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Loan Payments.Principal Paid",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Total Payment Amount",
+      "sourceLogicalColumn" : "logicalColumn:Loan Payment.Loan Payments.Total Payment Amount",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

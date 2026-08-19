@@ -1,0 +1,9 @@
+{
+  "physicalTable": {
+    "name": "D7 COUNTRIES",
+    "sourceTable": "physicalTable:PGSQL_DB.countries",
+    "caching": {
+      "enable": true
+    }
+  }
+}

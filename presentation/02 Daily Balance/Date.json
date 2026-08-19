@@ -1,0 +1,30 @@
+{
+  "presentationTable" : {
+    "name" : "Date",
+    "presentationColumns" : [ {
+      "name" : "Date Key",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Date.Date Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Day Of Week",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Date.Day Of Week",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Date",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Date.Date",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Month",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Date.Month",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Quarter",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Date.Quarter",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Year",
+      "sourceLogicalColumn" : "logicalColumn:Account Balance.Date.Year",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}

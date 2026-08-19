@@ -1,0 +1,34 @@
+{
+  "presentationTable" : {
+    "name" : "Customer Interactions",
+    "presentationColumns" : [ {
+      "name" : "Branch Key",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Customer Interactions.Branch Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Channel Key",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Customer Interactions.Channel Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Customer Key",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Customer Interactions.Customer Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Date Key",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Customer Interactions.Date Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Duration (Seconds)",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Customer Interactions.Duration (Seconds)",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Interaction Fact Key",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Customer Interactions.Interaction Fact Key",
+      "useLogicalColumnName" : true
+    }, {
+      "name" : "Satisfaction Score",
+      "sourceLogicalColumn" : "logicalColumn:Customer Interaction.Customer Interactions.Satisfaction Score",
+      "useLogicalColumnName" : true
+    } ]
+  }
+}
